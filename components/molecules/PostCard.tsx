@@ -21,7 +21,7 @@ export function PostCard({ post, onEdit, onDelete }: Props) {
               Edit
             </Button>
           )}
-          {onDelete && <Button onClick={() => onDelete(post)}>Delete</Button>}
+          {onDelete && <Button variant="danger" onClick={() => onDelete(post)}>Delete</Button>}
         </div>
       )}
     </article>

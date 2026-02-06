@@ -13,6 +13,7 @@ export default {
         surface: "rgb(var(--color-surface) / <alpha-value>)",
         text: "rgb(var(--color-text) / <alpha-value>)",
         muted: "rgb(var(--color-muted) / <alpha-value>)",
+        danger: "rgb(var(--color-danger) / <alpha-value>)",
 
         primary: {
           DEFAULT: "rgb(var(--color-primary) / <alpha-value>)",

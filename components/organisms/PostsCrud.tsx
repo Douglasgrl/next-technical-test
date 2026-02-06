@@ -70,7 +70,14 @@ export function PostsCrud({ initialPosts }: Props) {
 
   return (
     <div className="grid gap-6">
-      <div className="flex items-center justify-end gap-3">
+      <div className="flex items-center justify-between gap-4 border-b border-border/40 pb-6">
+        <div>
+          <h1 className="text-3xl font-semibold tracking-tight">
+            Technical Test
+          </h1>
+          <p className="text-muted mt-1">ePayco</p>
+        </div>
+
         {!isCreating && !editing && (
           <Button onClick={() => setIsCreating(true)} disabled={loading}>
             New post
@@ -90,15 +97,23 @@ export function PostsCrud({ initialPosts }: Props) {
           onSubmit={editing ? handleUpdate : handleCreate}
         />
       )}
-
-      <PostList
-        posts={posts}
-        onEdit={(p) => {
-          setIsCreating(false);
-          setEditing(p);
-        }}
-        onDelete={handleDelete}
-      />
+      {posts.length === 0 ? (
+        <div className="bg-surface border border-border/50 rounded-xl p-8 text-center">
+          <p className="text-text font-medium">No posts yet</p>
+          <p className="text-muted mt-1">
+            Create the first post to get started.
+          </p>
+        </div>
+      ) : (
+        <PostList
+          posts={posts}
+          onEdit={(p) => {
+            setIsCreating(false);
+            setEditing(p);
+          }}
+          onDelete={handleDelete}
+        />
+      )}
     </div>
   );
 }
