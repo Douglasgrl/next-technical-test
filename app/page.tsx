@@ -1,5 +1,5 @@
 import { getPosts } from "@/lib/api/posts";
-import { PostList } from "@/components/organisms/PostList";
+import { PostsCrud } from "@/components/organisms/PostsCrud";
 
 export default async function Home() {
   const posts = await getPosts();
@@ -14,7 +14,7 @@ export default async function Home() {
           <p className="text-muted text-xl mt-1">ePayco</p>
         </header>
 
-        <PostList posts={posts.slice(0, 9)} />
+        <PostsCrud initialPosts={posts.slice(0, 9)} />
       </div>
     </main>
   );
