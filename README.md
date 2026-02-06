@@ -28,18 +28,20 @@ Consiste en una aplicación web sencilla que consume la API pública **jsonplace
 
 ```bash
 npm install
+```
 
 ### 2) Ejecutar el servidor de desarrollo
 
+```bash
 npm run dev
+```
 
-### 3) Abrir Aplicación
+### 3) Abrir la aplicación
 
 http://localhost:3000
 
-📝 Notas
+## 📝 Notas
 
-La API jsonplaceholder no persiste la información.
+La API **jsonplaceholder** no persiste la información.
 
 Las operaciones de crear, editar y eliminar posts se reflejan mediante estado local en la aplicación.
-
